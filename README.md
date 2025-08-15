@@ -1,0 +1,2 @@
+# Lulz
+Anything funny and 💩
